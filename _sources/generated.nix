@@ -20,15 +20,15 @@
   };
   schemastore-nvim = {
     pname = "schemastore-nvim";
-    version = "abc95e13502ff3acbed151de97667174b2e4132d";
+    version = "1d0f91de33e3c508cd872129332704a4201d262c";
     src = fetchFromGitHub {
       owner = "B0o";
       repo = "SchemaStore.nvim";
-      rev = "abc95e13502ff3acbed151de97667174b2e4132d";
+      rev = "1d0f91de33e3c508cd872129332704a4201d262c";
       fetchSubmodules = false;
-      sha256 = "sha256-JeSBPa+4RO5BQom4IHT7n0CrBFHsC/Ok4RmxBuulyZ4=";
+      sha256 = "sha256-hzy/23FE5vBEibJuqgEPRfxGsDXIyE+/1MM78/0zofA=";
     };
-    date = "2026-11-20";
+    date = "2026-12-18";
   };
   ts-error-translator-nvim = {
     pname = "ts-error-translator-nvim";
@@ -52,14 +52,14 @@
   };
   vimdoc-ja = {
     pname = "vimdoc-ja";
-    version = "23bb2bcc8b4fdb90c126a01967fc29e22b516bbd";
+    version = "ce6b8e31b06ece5d372e54829a70fd53500af6a0";
     src = fetchFromGitHub {
       owner = "vim-jp";
       repo = "vimdoc-ja";
-      rev = "23bb2bcc8b4fdb90c126a01967fc29e22b516bbd";
+      rev = "ce6b8e31b06ece5d372e54829a70fd53500af6a0";
       fetchSubmodules = false;
-      sha256 = "sha256-SoIUKGPABEjpbysr7Ur0Y/bwQ2xY3UA+cPwBuQsq57M=";
+      sha256 = "sha256-G9zEN3vRz9VH4KD3nrPlA3JCtzDU4s1tsiOlP4CY1UI=";
     };
-    date = "2026-11-08";
+    date = "2026-12-17";
   };
 }

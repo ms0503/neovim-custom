@@ -22,7 +22,7 @@
     },
     "schemastore-nvim": {
         "cargoLock": null,
-        "date": "2026-11-20",
+        "date": "2026-12-18",
         "extract": null,
         "name": "schemastore-nvim",
         "passthru": null,
@@ -34,12 +34,12 @@
             "name": null,
             "owner": "B0o",
             "repo": "SchemaStore.nvim",
-            "rev": "abc95e13502ff3acbed151de97667174b2e4132d",
-            "sha256": "sha256-JeSBPa+4RO5BQom4IHT7n0CrBFHsC/Ok4RmxBuulyZ4=",
+            "rev": "1d0f91de33e3c508cd872129332704a4201d262c",
+            "sha256": "sha256-hzy/23FE5vBEibJuqgEPRfxGsDXIyE+/1MM78/0zofA=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "abc95e13502ff3acbed151de97667174b2e4132d"
+        "version": "1d0f91de33e3c508cd872129332704a4201d262c"
     },
     "ts-error-translator-nvim": {
         "cargoLock": null,
@@ -79,7 +79,7 @@
     },
     "vimdoc-ja": {
         "cargoLock": null,
-        "date": "2026-11-08",
+        "date": "2026-12-17",
         "extract": null,
         "name": "vimdoc-ja",
         "passthru": null,
@@ -91,11 +91,11 @@
             "name": null,
             "owner": "vim-jp",
             "repo": "vimdoc-ja",
-            "rev": "23bb2bcc8b4fdb90c126a01967fc29e22b516bbd",
-            "sha256": "sha256-SoIUKGPABEjpbysr7Ur0Y/bwQ2xY3UA+cPwBuQsq57M=",
+            "rev": "ce6b8e31b06ece5d372e54829a70fd53500af6a0",
+            "sha256": "sha256-G9zEN3vRz9VH4KD3nrPlA3JCtzDU4s1tsiOlP4CY1UI=",
             "sparseCheckout": [],
             "type": "github"
         },
-        "version": "23bb2bcc8b4fdb90c126a01967fc29e22b516bbd"
+        "version": "ce6b8e31b06ece5d372e54829a70fd53500af6a0"
     }
 }
